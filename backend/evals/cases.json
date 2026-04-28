@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "id": "direct-medium-stripe-to-grid",
+      "tone": "direct",
+      "length": "medium",
+      "profile": {
+        "profileUrl": "https://www.linkedin.com/in/sarah-patel-test",
+        "name": "Sarah Patel",
+        "headline": "Senior Product Manager · Climate tech · ex-Stripe payments",
+        "about": "Building forecasting tools for grid operators. Before this: 4 years at Stripe shipping payment APIs.",
+        "currentRole": "Senior Product Manager",
+        "currentCompany": "GridAware",
+        "capturedAt": "2026-04-28T17:00:00Z"
+      },
+      "pitch": "Director of Product role at Series A clean energy startup. 12 people, post-A, building demand response software.",
+      "recentPost": null
+    },
+    {
+      "id": "warm-short-meetings-post",
+      "tone": "warm",
+      "length": "short",
+      "profile": {
+        "profileUrl": "https://www.linkedin.com/in/marcus-liu-test",
+        "name": "Marcus Liu",
+        "headline": "Engineering Manager · ex-IC of 10 years",
+        "about": "Trying to give my team more leverage than I had as an IC.",
+        "currentRole": "Engineering Manager",
+        "currentCompany": "TileScale",
+        "capturedAt": "2026-04-28T17:00:00Z"
+      },
+      "pitch": "EM role at Series B infra company. 8 ICs, real autonomy, fewer meetings than typical EM gigs. Comp $230-270K base.",
+      "recentPost": "Posted ~2 weeks ago about the 'manager track' for ex-ICs being mostly a ladder of meetings — argued the EM role is poorly designed and most companies don't admit it."
+    },
+    {
+      "id": "cheeky-medium-k8s-post",
+      "tone": "cheeky",
+      "length": "medium",
+      "profile": {
+        "profileUrl": "https://www.linkedin.com/in/alex-chen-test",
+        "name": "Alex Chen",
+        "headline": "Staff Engineer · Distributed Systems · Currently keeping FinTech APIs from falling over",
+        "about": "Started in compilers, ended up in distributed systems. Currently focused on multi-region failover.",
+        "currentRole": "Staff Engineer",
+        "currentCompany": "FinTech Corp",
+        "capturedAt": "2026-04-28T17:00:00Z"
+      },
+      "pitch": "Staff Engineer for our payments infra team. Rebuilding cross-region replay. Series B, remote, $250-300K + equity.",
+      "recentPost": "Posted ~4 days ago about K8s reserved capacity overspending — argued most teams overspend because nobody owns the cost line item."
+    }
+  ]
+}
